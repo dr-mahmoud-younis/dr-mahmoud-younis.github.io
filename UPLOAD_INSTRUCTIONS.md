@@ -1,35 +1,25 @@
-# Upload Instructions — New Article: Lactoferrin (اللاكتوفيرين)
+# Upload Instructions — Injection Site Rotation article + video
 
-**Article:** «اللاكتوفيرين: البروتين الذي يخطف الحديد من البكتيريا» / "Lactoferrin: the protein that steals iron from bacteria"
-Built from your "Lactoferrin: clinical pearls" notes — full bilingual article (Arabic + English) with two custom illustrations matching the site's style.
+Article: «حيل تدوير أماكن حقن الإنسولين...» / "Injection Site Rotation Hacks: Does a Simple Anatomical Trick Reduce Lipohypertrophy and Improve Insulin Absorption?"
 
-## Files to upload (6 files)
+## Files to upload (8 files)
 
 | # | File | What it is |
 |---|------|-----------|
-| 1 | `lactoferrin-the-protein-that-steals-iron-from-bacteria.html` | The standalone article page (AR + EN with toggle) |
-| 2 | `lactoferrin-mechanism-ar.svg` | Arabic illustration (three roles of lactoferrin) |
-| 3 | `lactoferrin-mechanism-en.svg` | English illustration (same, mirrored) |
-| 4 | `index.html` | Homepage — lactoferrin added as the **first article card** (popup shows full text + 20 articles now) |
-| 5 | `articles.html` | Articles index — lactoferrin added at the **top of the list** (20 articles) |
-| 6 | `sitemap.xml` | New article URL added, dates updated to 2026-11-21 |
+| 1 | `injection-site-rotation-hacks-does-a-simple-anatomical-trick.html` | Article page (AR + EN), video embedded after the intro |
+| 2 | `insulin-rotation-quadrant-map-ar.svg` | Arabic figure |
+| 3 | `insulin-rotation-quadrant-map-en.svg` | English figure |
+| 4 | `reel-injection-rotation.mp4` | Your voiced video (Egyptian Arabic, 1080x1920, 73 s) |
+| 5 | `reel-injection-rotation.jpg` | Video poster |
+| 6 | `index.html` | Homepage: article card first in articles; video card first in Videos (10 videos) |
+| 7 | `articles.html` | New article at the top of the list |
+| 8 | `sitemap.xml` | New URL added |
 
-## How to upload (GitHub web interface)
+## How to upload
+1. https://github.com/dr-mahmoud-younis/dr-mahmoud-younis.github.io
+2. Add file -> Upload files, drag all files together (index.html, articles.html, sitemap.xml replace the existing ones)
+3. Commit message: `Add injection site rotation article + voiced video`
 
-1. Go to https://github.com/dr-mahmoud-younis/dr-mahmoud-younis.github.io
-2. Click **Add file → Upload files**
-3. Drag & drop **all 6 files together** (they replace existing index.html, articles.html and sitemap.xml — that is expected)
-4. Commit message (optional): `Add lactoferrin article (AR+EN) with illustrations`
-5. Click **Commit changes**
-
-## Verify after upload (wait ~1 minute, hard-refresh with Ctrl+F5)
-
-- **Homepage** → المقالات الطبية section: first card is «اللاكتوفيرين: البروتين الذي يخطف الحديد من البكتيريا» — click it: the popup opens with the full article, and the "فتح في صفحة مستقلة" button opens the standalone page
-- **Articles page** (articles.html): the lactoferrin article is at the top of the list
-- **Standalone page**: illustrations appear in both Arabic and English (use the English button at the top)
-- Everything else (videos section, rumination article, etc.) is unchanged and still working
-
-## Notes
-
-- No other files change. The article page includes the standard booking CTA and "more articles" links.
-- The article keeps every fact from your clinical pearls: 80 kDa / 300× iron affinity / pH ≈ 3, lactoferricin, LPS + heparan sulfate binding, IL-6 & TNF-α lowering, intelectin-1 & LRP1 receptors, fecal lactoferrin (IBD vs IBS, calprotectin-like, room-temperature stable, needs stool-pathogen pairing), atypical pANCA anti-lactoferrin (UC/PSC/AIH/SLE/RA, low specificity), tear lactoferrin (Sjögren's, diabetic dry eye), plasma lactoferrin (non-specific), C/EBPε specific granule deficiency, bovine LF 100–250 mg/day in iron-deficiency anemia (hepcidin/ferroportin mechanism, best evidence in pregnancy, small heterogeneous trials), ELFIN & LIFT negative RCTs in preterm infants, bone (preclinical only), metabolic (small Japanese trials, inconsistent glycemic data), COVID-19 (no convincing RCTs), enteric coating, cow's milk protein allergy caution, iron-overload caution.
+## Verify (wait ~1 minute, Ctrl+F5)
+- Homepage: first article card and first video card are the new ones; video plays with voice
+- Article page: video appears under the first paragraph in Arabic and in English; figure shows in both languages

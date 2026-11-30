@@ -1,33 +1,29 @@
-# تعليمات الرفع — Upload Instructions
-## مقال البنتوكسيفيلين / Pentoxifylline article
+# تعليمات الرفع — Upload Instructions (المرة الثانية — Round 2)
 
-**Article:** «البنتوكسيفيلين كإستراتيجية مكمّلة في فرط السكر المستمر ومقاومة الإنسولين الالتهابية»
-**Pentoxifylline as an Adjunctive Strategy for Persistent Hyperglycemia and Inflammatory Insulin Resistance**
+**سبب هذه الجولة:** الملفات المرفوعة سابقًا كانت نسخة قديمة (قبل دمج الفيديو)، ولم يكن صفحة الرئيسية (index.html) ضمن الحزمة إطلاقًا — لذلك المقال لا يظهر في الصفحة الرئيسية، والفيديو غير موجود على الموقع (روابطه تعطي 404).
+**Why this round:** the files uploaded earlier were the old package (before the reel was integrated), and `index.html` was never part of any package — so the article does not appear on the homepage, and the reel files are missing (404).
 
-## الملفات المطلوب رفعها — Files to upload (3 files)
+## الملفات المطلوب رفعها — Files to upload (4 files only)
 
 | # | الملف / File | الوصف / What it is |
 |---|------|-----------|
-| 1 | `pentoxifylline-as-an-adjunctive-strategy-for-persistent.html` | صفحة المقال (عربي RTL + إنجليزي LTR مع زر تبديل اللغة) — Article page, bilingual with EN/AR toggle, evidence table + 12 PubMed references |
-| 2 | `articles.html` | قائمة المقالات: المقال الجديد في أعلى القائمة — Articles index: new article first in the list |
-| 3 | `sitemap.xml` | رابط المقال الجديد مضاف — New URL added |
+| 1 | `index.html` | الصفحة الرئيسية المحدّثة: الفيديو الجديد أول قائمة «فيديوهات» + رابط المقال في قائمة المقالات أسفل الصفحة — Updated homepage: reel first in the Videos section + article link in the articles list at the bottom |
+| 2 | `pentoxifylline-as-an-adjunctive-strategy-for-persistent.html` | نسخة المقال مع الفيديو مدمجًا بعد المقدمة في النسختين العربية والإنجليزية — Article page WITH the reel embedded after the intro in both AR and EN sections |
+| 3 | `reel-pentoxifylline.mp4` | الفيديو القصير (~5.8 MB) — the reel video (~5.8 MB) |
+| 4 | `reel-pentoxifylline.jpg` | صورة الغلاف (poster) — the poster image |
+
+> ملفا `articles.html` و `sitemap.xml` موجودان بالفعل على الموقع بنسخة صحيحة — لا حاجة لرفعهما مرة أخرى.
+> `articles.html` and `sitemap.xml` are already correct on the live site — no need to upload them again.
 
 ## طريقة الرفع — How to upload
 
 1. افتح https://github.com/dr-mahmoud-younis/dr-mahmoud-younis.github.io
-2. **Add file → Upload files** — اسحب الملفات الثلاثة معًا (الملفان articles.html وsitemap.xml يحلّان محل الموجودَين — drag all 3 files together; articles.html and sitemap.xml replace the existing ones)
-3. رسالة الالتزام — Commit message: `Add pentoxifylline article (bilingual AR/EN)`
+2. **Add file → Upload files** — اسحب الملفات الأربعة من هذا المجلد معًا (index.html والمقال يحلّان محل الموجودَين، والفيديو والغلاف يُضافان جديدًا) — drag all 4 files together (index.html and the article replace the existing ones; the video and poster are new)
+3. مهم: تأكد أن أسماء الملفات كما هي بالضبط بعد الرفع (بدون أرقام أو أقواس مضافة) — important: make sure filenames stay exactly as they are (no added numbers or parentheses)
+4. رسالة الالتزام — Commit message: `Add pentoxifylline reel to homepage and article, update article with video embeds`
 
-## التحقق — Verify (انتظر دقيقة ثم Ctrl+F5 / wait ~1 min then Ctrl+F5)
+## التحقق — Verify (انتظر ~1 دقيقة ثم Ctrl+F5 / wait ~1 min then Ctrl+F5)
 
-- صفحة المقال: https://dr-mahmoud-younis.github.io/pentoxifylline-as-an-adjunctive-strategy-for-persistent.html
-- الزر «English» في أعلى الصفحة يبدّل إلى النسخة الإنجليزية LTR — the "English" button switches to the LTR English version
-- صفحة المقالات: https://dr-mahmoud-younis.github.io/articles.html — المقال أول عنصر في القائمة / article first in list
-
-## محتوى المقال — Article content
-
-- الجمهور: الأطباء (تقديم سريري دقيق) — Audience: physicians
-- ~1,700 كلمة لكل لغة — ~1,700 words per language
-- الأقسام: الالتهاب ومقاومة الإنسولين، آلية الدواء (cAMP، TNF-α، NF-κB، IRS-1)، جدول أدلة (Satapathy 2004، Han 2015، PREDIAN، Rodríguez-Morán 2006)، المريض المرشح، الجرعة والسلامة
-- 12 مرجعًا حقيقيًا من PubMed مع روابط — 12 verified PubMed references with links
-- التنسيق مطابق لهوية الموقع تمامًا (الألوان، الخطوط Amiri/Cairo، الوضع الليلي، صندوق الحجز، تحليلات الزيارات)
+- الصفحة الرئيسية: https://dr-mahmoud-younis.github.io/ — الفيديو أول عنصر في قسم «فيديوهات»، والمقال في قائمة المقالات أسفل الصفحة — homepage: reel first under "Videos", article in the list at the bottom
+- صفحة المقال: https://dr-mahmoud-younis.github.io/pentoxifylline-as-an-adjunctive-strategy-for-persistent.html — الفيديو يظهر بعد المقدمة (عربي وإنجليزي) ويشتغل بصوت مصري — reel visible after the intro in both languages, plays with Egyptian voice
+- الفيديو مباشرة: https://dr-mahmoud-younis.github.io/reel-pentoxifylline.mp4 — يجب أن يعمل (كان 404) — must load (was 404)

@@ -13,11 +13,15 @@
 | `elevated-androstenedione-normal-dheas.html` | Add | Standalone bilingual AR/EN article with language toggle, embedded vertical reel, transcript, Schema.org data, and references |
 | `reel-elevated-androstenedione-normal-dheas-ar.mp4` | Add | 720×1280 vertical reel, Egyptian Arabic voiceover, about 1:50, H.264/AAC |
 | `reel-elevated-androstenedione-normal-dheas-ar-poster.jpg` | Add | Vertical cover image |
-| `index.html` | Replace | Adds the article to Medical articles (article posts removed from News) and the reel to Videos; video count 16 → 17 |
+| `index.html` | Replace | Adds the article to Medical articles and the reel to Videos; shows only 3 videos initially with Show all videos; removes article announcements from News; video count 16 → 23 |
 | `articles.html` | Replace | Adds the article at the top of the medical articles list |
 | `sitemap.xml` | Replace | Adds the new URL and updates lastmod to 2026-12-07 |
 
 Optional source files included in this folder: Arabic and English Markdown articles and the Arabic reel script.
+
+**News section:** article announcements have been removed. News now keeps only non-article items such as research publications, the clinic website launch, and the follow-up note.
+
+**Videos section:** only the first 3 videos are visible initially; the remaining videos appear after pressing **Show all videos**.
 
 ## Fast browser upload
 

@@ -1,0 +1,10 @@
+#bg3d{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.r3{opacity:0;transform:perspective(900px) translate3d(0,40px,-70px) rotateX(12deg);transform-origin:50% 100%;transition:opacity .7s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+.r3.in{opacity:1;transform:none}
+.r3.done{transition:transform .25s ease,box-shadow .25s ease}
+.t3{transition:transform .25s ease,box-shadow .25s ease;will-change:transform}
+.t3.r3:not(.in){will-change:auto}
+.g div.t3:hover,.app.t3:hover,.ph.t3:hover{box-shadow:0 22px 44px -22px rgba(0,0,0,.45)}
+.ph.t3:hover{box-shadow:0 0 0 8px var(--bg),0 0 0 9px var(--gold),0 26px 50px -20px rgba(0,0,0,.5)}
+@media(prefers-reduced-motion:reduce){.r3{opacity:1;transform:none;transition:none}}
+@media print{#bg3d{display:none}.r3{opacity:1;transform:none}}

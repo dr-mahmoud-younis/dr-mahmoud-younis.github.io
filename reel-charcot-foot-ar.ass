@@ -1,0 +1,28 @@
+[Script Info]
+Title: Charcot Foot - Arabic Reel Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,39,&H003A3012,&H002E7A9A,&H00F0F5F7,&HAADFEAEE,0,0,0,0,100,100,0,0,3,1,0,2,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.86,Default,,0,0,0,,قدم سخنة، حمرا ومتورمة، وعندك اعتلال\Nأعصاب؟
+Dialogue: 0,0:00:04.04,0:00:09.43,Default,,0,0,0,,حتى لو مش بتوجعك، اشتبه في قدم شاركو لحد\Nما الطبيب يستبعدها.
+Dialogue: 0,0:00:09.61,0:00:15.27,Default,,0,0,0,,ضعف الإحساس ممكن يخلي إصابات العضم\Nالصغيرة تعدّي من غير ما تحس.
+Dialogue: 0,0:00:15.45,0:00:20.48,Default,,0,0,0,,قلل التحميل، وابدأ بسرعة جهاز تثبيت\Nوتفريغ مرتفع للركبة،
+Dialogue: 0,0:00:20.66,0:00:25.50,Default,,0,0,0,,زي حذاء المشي الهوائي «إير ووكر بوت» لو\Nالمختص اختاره.
+Dialogue: 0,0:00:25.68,0:00:29.19,Default,,0,0,0,,التصوير مهم، لكنه ما يأخرش حماية القدم.
+Dialogue: 0,0:00:29.37,0:00:34.31,Default,,0,0,0,,اختيار الجهاز وضبطه عند المختص، مش أي\Nبوت جاهز من نفسك.
+Dialogue: 0,0:00:34.49,0:00:39.69,Default,,0,0,0,,وبعض الأجهزة بتتشال؛ ما توقفش استخدامه\Nإلا بتعليمات فريقك.
+Dialogue: 0,0:00:39.87,0:00:45.89,Default,,0,0,0,,فرق الحرارة بين القدمين أكتر من درجتين\Nمئويتين علامة مهمة للمتابعة،
+Dialogue: 0,0:00:46.07,0:00:48.85,Default,,0,0,0,,لما نقيس نفس المكان في القدمين.
+Dialogue: 0,0:00:49.03,0:00:54.06,Default,,0,0,0,,مش تشخيص لوحده، وما تغيّرش الجهاز بناءً\Nعلى قراءة واحدة.
+Dialogue: 0,0:00:54.24,0:00:56.85,Default,,0,0,0,,اطلب تقييمًا عاجلًا النهارده.
+Dialogue: 0,0:00:57.03,0:01:02.69,Default,,0,0,0,,ولو فيه جرح أو صديد أو حمى أو احمرار\Nبينتشر بسرعة، روح للطوارئ.
+Dialogue: 0,0:01:02.87,0:01:05.20,Default,,0,0,0,,ما تمشيش عليها وإنت مستني.

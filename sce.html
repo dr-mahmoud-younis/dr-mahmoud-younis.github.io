@@ -10,7 +10,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1d23;--card:#162a32;--ink:#e6f1f3;--mute:#9bb3bb;--line:#2d4650;--acc:#5cc4cf;--on:#06252a;--ok:#1c4631;--no:#542c2b;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0e1d23;--card:#162a32;--ink:#e6f1f3;--mute:#9bb3bb;--line:#2d4650;--acc:#5cc4cf;--on:#06252a;--ok:#1c4631;--no:#542c2b;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
-main{max-width:46rem;margin:auto;padding:1.25rem}h1{font-size:1.7rem;margin:.5rem 0}p{margin:.6rem 0}.m{color:var(--mute)}
+h1{font-size:1.7rem;margin:.5rem 0}p{margin:.6rem 0}.m{color:var(--mute)}
 nav{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
 button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.5rem .8rem;cursor:pointer}
 button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc)}
@@ -24,6 +24,19 @@ details{margin-top:2rem}
 #cv h2{font-size:1.05rem;margin:0 0 .4rem}#cv ul{padding-left:1.1rem;margin:.4rem 0}#cv ul:empty{display:none}
 #cv label{display:block;flex:1;min-width:10rem}#cv select,#cv input{display:block;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.4rem}
 .cv-r{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.5rem}
+.app{display:flex;flex-direction:column;max-width:80rem;margin:auto;padding:1rem;gap:.5rem}
+aside{display:contents}.head{order:1}main{order:2;min-width:0;width:100%;max-width:56rem}.tools{order:3}
+.head h1{font-size:1.25rem;line-height:1.25}.head p{font-size:.9rem}
+nav{flex-wrap:nowrap;overflow-x:auto;margin:.6rem 0 0;padding:3px}nav button{white-space:nowrap}
+#stat{margin:0 0 .4rem;font-size:.9rem}#q p{margin:.4rem 0}
+.o{margin:.35rem 0;padding:.45rem .8rem;line-height:1.4}
+.act{position:sticky;bottom:env(safe-area-inset-bottom,0px);background:var(--bg);margin:0;padding:.6rem 0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tools details{margin-top:.5rem}.tools #cv{margin:.5rem 0}#cv .cv-r label{min-width:100%}
+@media (min-width:60rem){
+.app{display:grid;grid-template-columns:18rem minmax(0,1fr);gap:2rem;align-items:start}
+aside{display:block;position:sticky;top:env(safe-area-inset-top,0px);max-height:100vh;max-height:100dvh;overflow-y:auto;padding:0 1rem 1rem 0;border-right:1px solid var(--line)}
+nav{flex-direction:column;overflow:visible;gap:.25rem}nav button{text-align:left;padding:.35rem .7rem}
+main{justify-self:center}}
 </style>
 <script data-goatcounter="https://drmahmoudyounis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <meta name="description" content="أسئلة تدريبية لامتحان SCE في الغدد الصماء والسكر | SCE Endocrinology practice questions">
@@ -35,13 +48,15 @@ details{margin-top:2rem}
 <meta property="og:type" content="article">
 </head>
 <body>
-<main>
+<div class="app">
+<aside>
+<div class="head">
 <p><a href="https://dr-mahmoud-younis.github.io/" style="color:var(--acc)">← <bdi>د. محمود يونس</bdi></a></p>
 <h1>SCE Endocrinology question bank</h1>
 <p class="m">Best-of-five practice for Endocrinology and Diabetes. Unofficial; check answers against current guidelines.</p>
-<nav id="nav"></nav>
-<p class="m" id="stat" aria-live="polite"></p>
-<div id="q"></div>
+<nav id="nav" aria-label="Topics"></nav>
+</div>
+<div class="tools">
 <section id="cv" aria-label="Unit converter">
 <h2>Unit converter</h2>
 <ul id="cv-found"></ul>
@@ -49,13 +64,19 @@ details{margin-top:2rem}
 <div class="cv-r"><label><span id="cv-sl"></span><input id="cv-si" type="number" step="any" inputmode="decimal"></label>
 <label><span id="cv-ul"></span><input id="cv-us" type="number" step="any" inputmode="decimal"></label></div>
 </section>
-<p><button id="next" class="go">Next question</button> <button id="wrong">Retry my mistakes</button> <button id="reset">Reset this section</button></p>
 <details><summary>Add more questions</summary>
 <p>Paste a JSON list. Each item is ["Section", "Question", ["Correct answer", "B", "C", "D", "E"], "Explanation"]. Options are shuffled when shown.</p>
 <textarea id="json" aria-label="Questions as JSON"></textarea>
 <p><button id="add">Add questions</button> <span id="msg" role="status"></span></p>
 </details>
+</div>
+</aside>
+<main>
+<p class="m" id="stat" aria-live="polite"></p>
+<div id="q"></div>
+<p class="act"><button id="next" class="go">Next question</button> <button id="wrong">Retry my mistakes</button> <button id="reset">Reset this section</button></p>
 </main>
+</div>
 <script>
 const D="Diabetes",T="Thyroid",C="Calcium and bone",A="Adrenal",P="Pituitary and water",R="Reproductive",L="Lipids and obesity",N="Neuroendocrine";
 const base=[
